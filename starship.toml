@@ -2,7 +2,7 @@
 
 add_newline = true
 command_timeout = 1000
-format = """[╭](238) $os$username$hostname$directory$git_branch$git_status
+format = """[╭](238) $os$username$hostname$directory$git_branch$git_status$python
 [╰─](238)$character"""
 
 # Drop ugly default prompt characters
@@ -76,6 +76,8 @@ deleted = ' '
 
 [python]
 symbol = " "
+format = 'via [${symbol}${version} \(${virtualenv}\)]($style) '
+style = "bright-red"
 
 [cpp]
 symbol = " "
